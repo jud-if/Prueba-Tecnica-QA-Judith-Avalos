@@ -8,7 +8,7 @@ Este repositorio contiene la resolución de la prueba técnica para el cargo de 
 * **Testing:** Pytest y Requests (Automatización)
 * **Herramientas de apoyo:** Thunder Client / cURL
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 * `/parte1_logica`: Script con algoritmo de ordenamiento y limpieza de duplicados (sin funciones nativas).
 * `/parte2_backend`: API REST para gestión de notificaciones implementada con Patrón Factory.
 * `/parte3_qa`: Casos de prueba documentados y scripts de automatización.
